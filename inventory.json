@@ -1,0 +1,79 @@
+[
+  {
+    "sourceRepo": "mkayyal92-png/mahdi",
+    "sourcePath": "server.ts",
+    "targetPath": "src/services/ai/handlers/server_legacy.ts",
+    "priority": "Critical",
+    "rationale": "Contains AI endpoints and prompt orchestration to be modularized"
+  },
+  {
+    "sourceRepo": "mkayyal92-png/mahdi",
+    "sourcePath": "server.ts:SYSTEM_INSTRUCTION",
+    "targetPath": "src/lib/ai/prompts/carbonix-executive.json",
+    "priority": "Critical",
+    "rationale": "System instruction and persona templates"
+  },
+  {
+    "sourceRepo": "mkayyal92-png/Mahdi-Alkayyal",
+    "sourcePath": "firebase-blueprint.json",
+    "targetPath": "db/blueprints/firestore/firebase-blueprint.json",
+    "priority": "High",
+    "rationale": "Data model blueprint for mapping to Supabase"
+  },
+  {
+    "sourceRepo": "mkayyal92-png/Mahdi-Alkayyal",
+    "sourcePath": "firestore.rules",
+    "targetPath": "docs/db/firestore_rules_reference.md",
+    "priority": "High",
+    "rationale": "Security rules reference for RLS mapping"
+  },
+  {
+    "sourceRepo": "mkayyal92-png/odysseus",
+    "sourcePath": "docker-compose.yml",
+    "targetPath": "ops/ai/odysseus/docker-compose.yml",
+    "priority": "High",
+    "rationale": "Container orchestration patterns for local model hosting"
+  },
+  {
+    "sourceRepo": "mkayyal92-png/odysseus",
+    "sourcePath": "app.py",
+    "targetPath": "services/ai/odysseus/app.py",
+    "priority": "High",
+    "rationale": "LLM orchestration scripts (Python) — keep as service"
+  },
+  {
+    "sourceRepo": "mkayyal92-png/documentation",
+    "sourcePath": "docs/**",
+    "targetPath": "docs/",
+    "priority": "High",
+    "rationale": "Documentation site content to central docs"
+  },
+  {
+    "sourceRepo": "mkayyal92-png/gatsby-ecommerce-theme",
+    "sourcePath": "src/components/**",
+    "targetPath": "src/components/ui/from_gatsby/",
+    "priority": "Medium",
+    "rationale": "UI snippets to port to Next.js"
+  },
+  {
+    "sourceRepo": "mkayyal92-png/MDM",
+    "sourcePath": "supabase/**",
+    "targetPath": "db/supabase/",
+    "priority": "High",
+    "rationale": "Existing Supabase artifacts and SQL to be merged"
+  },
+  {
+    "sourceRepo": "mkayyal92-png/cli",
+    "sourcePath": "scripts/**",
+    "targetPath": "scripts/ci/",
+    "priority": "Low",
+    "rationale": "CI/release helpers"
+  },
+  {
+    "sourceRepo": "mkayyal92-png/carbonix",
+    "sourcePath": "app/page.tsx",
+    "targetPath": "app/page.tsx",
+    "priority": "Low",
+    "rationale": "Keep root landing page as-is"
+  }
+]

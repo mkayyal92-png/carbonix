@@ -1,0 +1,12 @@
+sourceRepo,sourcePath,targetPath,priority,rationale
+mkayyal92-png/mahdi,server.ts,src/services/ai/handlers/server_legacy.ts,Critical,Contains AI endpoints and prompt orchestration to be modularized
+mkayyal92-png/mahdi,server.ts,src/lib/ai/prompts/carbonix-executive.json,Critical,System instruction and persona templates
+mkayyal92-png/Mahdi-Alkayyal,firebase-blueprint.json,db/blueprints/firestore/firebase-blueprint.json,High,Data model blueprint for mapping to Supabase
+mkayyal92-png/Mahdi-Alkayyal,firestore.rules,docs/db/firestore_rules_reference.md,High,Security rules reference for RLS mapping
+mkayyal92-png/odysseus,docker-compose.yml,ops/ai/odysseus/docker-compose.yml,High,Container orchestration patterns for local model hosting
+mkayyal92-png/odysseus,app.py,services/ai/odysseus/app.py,High,LLM orchestration scripts (Python) — keep as service
+mkayyal92-png/documentation,docs/**,docs/,High,Documentation site content to central docs
+mkayyal92-png/gatsby-ecommerce-theme,src/components,src/components/ui/from_gatsby/,Medium,UI snippets to port to Next.js
+mkayyal92-png/MDM,supabase/**,db/supabase/,High,Existing Supabase artifacts and SQL to be merged
+mkayyal92-png/cli,scripts/**,scripts/ci/,Low,CI/release helpers
+mkayyal92-png/carbonix,app/page.tsx,app/page.tsx,Low,Keep root landing page as-is
